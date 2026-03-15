@@ -1,0 +1,36 @@
+/* src/components/PersonalInfo/PersonalInfo.css */
+
+.personal-info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 100%;
+}
+
+
+.personal-info-grid input[name="fullName"],
+.personal-info-grid input[name="address"] {
+  grid-column: span 2;
+}
+
+
+.input-label-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.recommended-tag {
+  font-size: 0.7rem;
+  color: #94a3b8;
+  font-style: italic;
+}
+
+.form-card h2 {
+  text-align: left;
+  justify-content: flex-start;
+  width: 100%;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
